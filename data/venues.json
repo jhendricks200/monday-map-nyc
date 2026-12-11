@@ -1,0 +1,112 @@
+[
+  {
+    "id": "betaworks-meatpacking",
+    "name": "Betaworks Studios",
+    "address": "29 Little W 12th St, New York, NY 10014",
+    "neighborhood": "Meatpacking",
+    "lat": 40.7399,
+    "lng": -74.0067,
+    "verified": true,
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "civic-hall-union-sq",
+    "name": "Civic Hall at Union Square",
+    "address": "124 E 14th St, New York, NY 10003",
+    "neighborhood": "Union Square",
+    "lat": 40.7336,
+    "lng": -73.9885,
+    "verified": true,
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "flatiron-28-w-23",
+    "name": "Flatiron Commons",
+    "address": "28 W 23rd St, New York, NY 10010",
+    "neighborhood": "Flatiron",
+    "lat": 40.7423,
+    "lng": -73.9919,
+    "verified": true,
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "soho-mercer-hub",
+    "name": "Mercer AI Loft",
+    "address": "114 Mercer St, New York, NY 10012",
+    "neighborhood": "SoHo",
+    "lat": 40.7236,
+    "lng": -73.9994,
+    "verified": true,
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "soho-crosby-lab",
+    "name": "Crosby Founders Studio",
+    "address": "56 Crosby St, New York, NY 10012",
+    "neighborhood": "SoHo",
+    "lat": 40.7224,
+    "lng": -73.9968,
+    "verified": true,
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "nomad-broadway-space",
+    "name": "NoMad Tech House",
+    "address": "1150 Broadway, New York, NY 10001",
+    "neighborhood": "NoMad",
+    "lat": 40.7443,
+    "lng": -73.9891,
+    "verified": true,
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "midtown-bryant-lab",
+    "name": "Bryant Park AI Forum",
+    "address": "42 W 42nd St, New York, NY 10036",
+    "neighborhood": "Midtown",
+    "lat": 40.7544,
+    "lng": -73.9835,
+    "verified": true,
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "hudson-yards-hub",
+    "name": "West Side Dev Hub",
+    "address": "450 W 33rd St, New York, NY 10001",
+    "neighborhood": "Hudson Yards",
+    "lat": 40.7532,
+    "lng": -73.9985,
+    "verified": true,
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "fidi-broad-st",
+    "name": "FiDi Startup Exchange",
+    "address": "85 Broad St, New York, NY 10004",
+    "neighborhood": "FiDi",
+    "lat": 40.7042,
+    "lng": -74.0112,
+    "verified": true,
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "williamsburg-wythe",
+    "name": "Wythe Builders Loft",
+    "address": "80 Wythe Ave, Brooklyn, NY 11249",
+    "neighborhood": "Williamsburg",
+    "lat": 40.7218,
+    "lng": -73.9579,
+    "verified": true,
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "dumbo-water-st",
+    "name": "DUMBO Founders Space",
+    "address": "55 Water St, Brooklyn, NY 11201",
+    "neighborhood": "DUMBO",
+    "lat": 40.7033,
+    "lng": -73.9916,
+    "verified": true,
+    "verifiedAt": "2026-12-10"
+  }
+]
