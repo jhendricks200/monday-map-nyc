@@ -108,5 +108,145 @@
     "lng": -73.9916,
     "verified": true,
     "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "368-9th-ave",
+    "name": "368 9th Ave",
+    "address": "368 9th Ave, New York, NY 10001, USA",
+    "neighborhood": "Hudson Yards",
+    "lat": 40.751213,
+    "lng": -73.997607,
+    "verified": true,
+    "verifiedAt": "2026-12-11"
+  },
+  {
+    "id": "34-cliff-st",
+    "name": "34 Cliff St",
+    "address": "34 Cliff St, New York, NY 10038, USA",
+    "neighborhood": "FiDi",
+    "lat": 40.7082751,
+    "lng": -74.004898,
+    "verified": true,
+    "verifiedAt": "2026-12-11"
+  },
+  {
+    "id": "st-george-boulangerie",
+    "name": "St. George Boulangerie",
+    "address": "St. George Boulangerie, 74 7th Ave S, New York, NY 10014, USA",
+    "neighborhood": "West Village",
+    "lat": 40.7321479,
+    "lng": -74.0038758,
+    "verified": true,
+    "verifiedAt": "2026-12-11"
+  },
+  {
+    "id": "reitler-kailas-rosenblatt",
+    "name": "Reitler Kailas & Rosenblatt",
+    "address": "Reitler Kailas & Rosenblatt, 885 3rd Ave 20th floor, New York, NY 10022, USA",
+    "neighborhood": "Midtown East",
+    "lat": 40.757915,
+    "lng": -73.968836,
+    "verified": true,
+    "verifiedAt": "2026-12-11"
+  },
+  {
+    "id": "ace-bar",
+    "name": "Ace Bar",
+    "address": "Ace Bar, 531 E 5th St, New York, NY 10009, USA",
+    "neighborhood": "East Village",
+    "lat": 40.724388,
+    "lng": -73.982865,
+    "verified": true,
+    "verifiedAt": "2026-12-11"
+  },
+  {
+    "id": "gunderson-dettmer",
+    "name": "Gunderson Dettmer",
+    "address": "Gunderson Dettmer, 1250 Broadway, New York, NY 10001, USA",
+    "neighborhood": "NoMad",
+    "lat": 40.747687,
+    "lng": -73.987877,
+    "verified": true,
+    "verifiedAt": "2026-12-11"
+  },
+  {
+    "id": "whiskey-cellar-nyc",
+    "name": "Whiskey Cellar NYC",
+    "address": "Whiskey Cellar NYC, in the cellar, 77 E 7th St, New York, NY 10003, USA",
+    "neighborhood": "East Village",
+    "lat": 40.727442,
+    "lng": -73.986305,
+    "verified": true,
+    "verifiedAt": "2026-12-11"
+  },
+  {
+    "id": "tap-haus-33",
+    "name": "Tap Haus 33",
+    "address": "Tap Haus 33, 14 E 33rd St, New York, NY 10016, USA",
+    "neighborhood": "Midtown South",
+    "lat": 40.74733,
+    "lng": -73.984299,
+    "verified": true,
+    "verifiedAt": "2026-12-11"
+  },
+  {
+    "id": "nyc-pit-pop-up",
+    "name": "NYC PIT Pop Up",
+    "address": "NYC PIT Pop Up, Floor -2, Shop #53, 185 Greenwich St Fl C2, New York, NY 10006, USA",
+    "neighborhood": "World Trade Center",
+    "lat": 40.710659,
+    "lng": -74.011899,
+    "verified": true,
+    "verifiedAt": "2026-12-11"
+  },
+  {
+    "id": "26-broadway",
+    "name": "26 Broadway",
+    "address": "26 Broadway, New York, NY 10004, USA",
+    "neighborhood": "FiDi",
+    "lat": 40.705629,
+    "lng": -74.013081,
+    "verified": true,
+    "verifiedAt": "2026-12-11"
+  },
+  {
+    "id": "lumas",
+    "name": "LUMAS",
+    "address": "LUMAS, 474 W Broadway, New York, NY 10012, USA",
+    "neighborhood": "SoHo",
+    "lat": 40.726748,
+    "lng": -74.000444,
+    "verified": true,
+    "verifiedAt": "2026-12-11"
+  },
+  {
+    "id": "unlisted",
+    "name": "Unlisted",
+    "address": "Unlisted, 3 Freeman Alley 11th Floor, New York, NY 10002, USA",
+    "neighborhood": "Bowery",
+    "lat": 40.721883,
+    "lng": -73.992806,
+    "verified": true,
+    "verifiedAt": "2026-12-11"
+  },
+  {
+    "id": "moxy-nyc-times-square",
+    "name": "Moxy NYC Times Square",
+    "address": "Moxy NYC Times Square, 485 7th Ave, New York, NY 10018, USA",
+    "neighborhood": "Garment District",
+    "lat": 40.752312,
+    "lng": -73.98912,
+    "verified": true,
+    "verifiedAt": "2026-12-11"
+  },
+  {
+    "id": "pueblo-querido-coffee-roasters-cafe-de-colombia-",
+    "name": "Pueblo Querido Coffee Roasters Cafe de Colombia 2",
+    "address": "34 N 6th St, Brooklyn, NY 11249, USA",
+    "neighborhood": "Williamsburg",
+    "lat": 40.7199491,
+    "lng": -73.9628168,
+    "verified": true,
+    "verifiedAt": "2026-12-11"
   }
 ]
